@@ -45,10 +45,11 @@ const GAMES = [
     title: "Mushroom Buddies",
     genre: "Adventure",
     players: "1–4 players",
-    blurb: "Mushroom heroes with your face plant flowers, set traps and beat giant bosses.",
+    blurb: "Mushroom heroes plant flowers, set traps and beat giant bosses.",
     cover: "covers/mushroom-buddies.png",
     color: "#f59ac4",
     download: null,
+    play: "play/mushroom-buddies/index.html",
   },
   {
     id: "bandits-go",
