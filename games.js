@@ -66,10 +66,11 @@ const GAMES = [
     title: "Feather Friends",
     genre: "Adventure",
     players: "1–4 players",
-    blurb: "Bird friends with magic feather wands take on a giant snowman, shark and eagle.",
+    blurb: "Bird friends with magic feather wands beat giant bosses, then spray water on fires to rescue lost animals.",
     cover: "covers/feather-friends.png",
     color: "#58a6f0",
     download: null,
+    play: "play/feather-friends/index.html",
   },
   {
     id: "anacondo",
