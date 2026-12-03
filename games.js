@@ -118,7 +118,7 @@ const GAMES = [
     title: "Bigfoot Hunters",
     genre: "Horror",
     players: "1–4 players",
-    blurb: "Hunt Bigfoot in a dark 3D forest at night: flashlights, trail cams, and a roar that means RUN.",
+    blurb: "Track down Bigfoot in the woods and get a clear picture.",
     cover: "covers/bigfoot-hunters.png",
     color: "#f2b441",
     download: null,
