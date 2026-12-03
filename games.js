@@ -120,7 +120,7 @@ const GAMES = [
     players: "1–4 players",
     blurb: "Track down Bigfoot in the woods and get a clear picture.",
     cover: "covers/bigfoot-hunters.png",
-    color: "#f2b441",
+    color: "#ef3f3a",
     download: null,
   },
   {
