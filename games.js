@@ -114,6 +114,16 @@ const GAMES = [
     download: null,
   },
   {
+    id: "bigfoot-hunters",
+    title: "Bigfoot Hunters",
+    genre: "Horror",
+    players: "1–4 players",
+    blurb: "Hunt Bigfoot in a dark 3D forest at night: flashlights, trail cams, and a roar that means RUN.",
+    cover: "covers/bigfoot-hunters.png",
+    color: "#f2b441",
+    download: null,
+  },
+  {
     id: "doom-dogs",
     title: "Doom Dogs",
     genre: "Horror",
