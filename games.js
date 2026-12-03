@@ -128,7 +128,7 @@ const GAMES = [
     title: "Doom Dogs",
     genre: "Horror",
     players: "1–4 players",
-    blurb: "Six sneaky dogs steal treats, toys and bones and dodge the dogcatcher.",
+    blurb: "Six sneaky dogs steal treats, toys and bones and dodge the dogcatcher. Watch out for the monsters!",
     cover: "covers/doom-dogs.png",
     color: "#ef3f3a",
     play: "play/doom-dogs/index.html",
