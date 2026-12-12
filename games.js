@@ -122,6 +122,7 @@ const GAMES = [
     cover: "covers/bigfoot-hunters.png",
     color: "#ef3f3a",
     download: null,
+    play: "play/bigfoot-hunters/index.html",
   },
   {
     id: "doom-dogs",
