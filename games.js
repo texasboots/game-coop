@@ -125,6 +125,17 @@ const GAMES = [
     play: "play/bigfoot-hunters/index.html",
   },
   {
+    id: "escape-the-dog",
+    title: "Escape the Dog",
+    genre: "Horror",
+    players: "1–2 players",
+    blurb: "The power is out. Find the fuses with your flashlight, hide from the grinning dog and get out alive.",
+    cover: "covers/escape-the-dog.png",
+    color: "#e0302a",
+    download: null,
+    play: "play/escape-the-dog/index.html",
+  },
+  {
     id: "doom-dogs",
     title: "Doom Dogs",
     genre: "Horror",
